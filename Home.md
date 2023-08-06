@@ -1,1 +1,1 @@
-Welcome to the AndroidEasterEggs wiki!
+# Welcome to the AndroidEasterEggs wiki!
