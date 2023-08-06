@@ -1,1 +1,0 @@
-* The application failed to uninstall
