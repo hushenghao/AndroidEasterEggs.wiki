@@ -2,7 +2,7 @@
 
 ## 🐞Known issues
 
-* [The application failed to uninstall](https://github.com/hushenghao/AndroidEasterEggs/wiki/The%20application%20failed%20to%20uninstall)
+* [Uninstall failed](https://github.com/hushenghao/AndroidEasterEggs/wiki/The%20application%20failed%20to%20uninstall)
 
 ## Protocols
 
