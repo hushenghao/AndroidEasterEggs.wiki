@@ -7,6 +7,7 @@
 ## 👷 Developers
 
 * [**Contributing**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/.github/CONTRIBUTING.md)
+* [**Translation**](https://crowdin.com/project/easter-eggs)
 
 ## ✍️ Protocols
 
