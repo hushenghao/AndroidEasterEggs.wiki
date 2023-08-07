@@ -6,7 +6,7 @@
 
 ## 👷 Developers
 
-* [**Contributing**](https://github.com/hushenghao/AndroidEasterEggs/)
+* [**Contributing**](https://github.com/hushenghao/AndroidEasterEggs/.github/CONTRIBUTING.md)
 
 ## Protocols
 
