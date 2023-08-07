@@ -1,4 +1,6 @@
-## [🏠 Home](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home)
+## 🏠 Home
+
+* [**👏 Welcome**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home)
 
 ## 🐞 Known issues
 
@@ -6,10 +8,10 @@
 
 ## 👷 Developers
 
-* [**Contributing**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/.github/CONTRIBUTING.md)
-* [**Translation**](https://crowdin.com/project/easter-eggs)
+* [**🤝 Contributing**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/.github/CONTRIBUTING.md)
+* [**🌍 Translation**](https://crowdin.com/project/easter-eggs)
 
 ## ✍️ Protocols
 
-* [**License**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/LICENSE)
-* [**Privacy Policy**](https://github.com/hushenghao/AndroidEasterEggs/wiki/隐私协议)
+* [**⚖️ License**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/LICENSE)
+* [**🖊️ Privacy Policy**](https://github.com/hushenghao/AndroidEasterEggs/wiki/隐私协议)
