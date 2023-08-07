@@ -6,8 +6,9 @@
 
 ## 👷 Developers
 
-* [**Contributing**](https://github.com/hushenghao/AndroidEasterEggs/.github/CONTRIBUTING.md)
+* [**Contributing**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/.github/CONTRIBUTING.md)
 
-## Protocols
+## ✍️ Protocols
 
+* [**License**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/LICENSE)
 * [**Privacy Policy**](https://github.com/hushenghao/AndroidEasterEggs/wiki/隐私协议)
