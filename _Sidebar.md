@@ -1,5 +1,6 @@
-|中文|English|
+|[中文](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home-zh-CN)|[English](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home)|
 |:-:|:-:|
+
 ----
 
 ## 🏠 Home
@@ -18,4 +19,4 @@
 ## ✍️ Protocols
 
 * [**⚖️ License**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/LICENSE)
-* [**🖊️ Privacy Policy**](https://github.com/hushenghao/AndroidEasterEggs/wiki/隐私协议)
+* [**🖊️ Privacy Policy**](https://github.com/hushenghao/AndroidEasterEggs/wiki/PrivacyPolicy)

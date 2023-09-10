@@ -1,4 +1,4 @@
-# Uninstall Easter Eggs (Deprecated)
+# ~~Uninstall Easter Eggs (Deprecated)~~
 
 **Before v1.9.6**, Easter Eggs is configured `android:hasFragileUserData="true"` on manifest.
 
