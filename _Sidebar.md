@@ -1,3 +1,7 @@
+|中文|English|
+|:-:|:-:|
+----
+
 ## 🏠 Home
 
 * [**👏 Welcome**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home)
