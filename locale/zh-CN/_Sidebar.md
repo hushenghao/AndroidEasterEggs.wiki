@@ -19,4 +19,4 @@
 ## ✍️ 协议
 
 * [**⚖️ 开源协议**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/LICENSE)
-* [**🖊️ 隐私协议**](https://github.com/hushenghao/AndroidEasterEggs/wiki/PrivacyPolicy-zh-CN)
+* [**🖊️ 隐私协议**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Privacy-policy-zh-CN)
