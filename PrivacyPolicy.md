@@ -1,28 +1,28 @@
-# 隐私协议
+# Privacy Policy
 
-**更新日期：2023/09/10**
+**Update Date: 2023/09/10**
 
-**生效日期：2022/08/20**
+**Effective Date: 2022/08/20**
 
-此隐私协议的目的，在于让您了解，当您使用 **Easter Eggs** 时，我们**不会访问和收集您的任何隐私数据**。
+The purpose of this Privacy Policy is to let you understand that when you use **Easter Eggs**, we ** do not access and collect any of your privacy data **.
 
-## 设备敏感权限
+## Device sensitive permission
 
-### 存储权限（仅Android 10以下）
+### Storage permissions (Android 10 and below only)
 
-* 用于在分享Cat <img src='https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/44f909e6-6fa0-4750-9b83-ffa7d904a4af' width='30'/> 时，将Cat的图片存储到相册，它们通常被存储在 `/sdcard/Pictures/Cats/` 路径下；
+* Used to save Cat Pictures <img src='https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/44f909e6-6fa0-4750-9b83-ffa7d904a4af' width='30'/> to the album when sharing Cat, they are usually stored in the `/sdcard/Pictures/Cats/` path;
 
 
-## 第三方SDK
+## Third party SDK
 
-无
+None
 
-## 其他
+## Other
 
-我们的隐私政策可能会不时更改，我们会在此页面上发布任何隐私政策更改，因此请定期进行审核。 在某些情况下，我们可能会为您提供其他形式的修改或更新通知。
+Our Privacy Policy may change from time to time and we will post any privacy policy changes on this page, so please review them regularly. In some cases, we may provide you with other forms of notification of changes or updates.
 
-## 联系信息
+## Contact information
 
-联系人：Hu Shenghao
+Contact: Hu Shenghao
 
-如果您有任何疑问或投诉，请通过电子邮件与我们联系：**dede.hu@qq.com**
+If you have any questions or complaints, please contact us via email: **dede.hu@qq.com**
