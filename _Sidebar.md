@@ -6,6 +6,7 @@
 ## 🏠 Home
 
 * [**👏 Welcome**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home)
+* [**☕ Sponsor**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Sponsor)
 
 ## 🐞 Known issues
 

@@ -6,6 +6,7 @@
 ## 🏠 主页
 
 * [**👏 欢迎**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home-zh-CN)
+* [**☕ 捐赠**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Sponsor-zh-CN)
 
 ## 🐞 已知问题
 
