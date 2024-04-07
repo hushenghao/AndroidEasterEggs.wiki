@@ -1,11 +1,12 @@
 | [中文](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home-zh-CN) | [English](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home) |
-| :-: | :-: |
+|:---------------------------------------------------------------------:|:--------------------------------------------------------------------:|
 
 ----
 
 ## 🏠 Home
 
 * [**👏 Welcome**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home)
+* [**🤖 Android Versions**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Android-versions)
 * [**☕ Sponsor**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Sponsor)
 
 ## 🐞 Known issues
