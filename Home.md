@@ -11,7 +11,7 @@ Collections the Android release Easter Egg
 
 <div align="center">
 
-![logo](../assets/image/ic_launcher_round.png)
+![logo](https://github.com/hushenghao/AndroidEasterEggs/blob/main/assets/image/ic_launcher_round.png?raw=true)
 
 </div>
 
