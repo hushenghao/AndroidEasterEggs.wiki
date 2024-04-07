@@ -4,7 +4,7 @@
 
 **Effective Date: 2022/08/20**
 
-The purpose of this Privacy Policy is to let you understand that when you use **Easter Eggs**, we ** do not access and collect any of your privacy data **.
+The purpose of this Privacy Policy is to let you understand that when you use **Easter Eggs**, we **do not access and collect any of your privacy data**.
 
 ## Device sensitive permission
 
