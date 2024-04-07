@@ -18,3 +18,8 @@ Collections the Android release Easter Egg
 This project contains the complete code of the system Easter eggs, which aims to organize and be
 compatible with all system easter eggs, so as to ensure that most devices can experience different
 versions of Easter eggs without making too many modifications to the easter egg's code.
+
+## Screenshots
+
+| ![Screenshot](https://github.com/hushenghao/AndroidEasterEggs/blob/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png) | ![Screenshot](https://github.com/hushenghao/AndroidEasterEggs/blob/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png) | ![Screenshot](https://github.com/hushenghao/AndroidEasterEggs/blob/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png) | ![Screenshot](https://github.com/hushenghao/AndroidEasterEggs/blob/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png) |
+|----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
