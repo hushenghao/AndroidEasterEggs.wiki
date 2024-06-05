@@ -20,10 +20,10 @@
 
 ## 👷 开发者
 
-* [**🤝 贡献**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/.github/CONTRIBUTING.md)
+* [**🤝 贡献**](https://github.com/hushenghao/AndroidEasterEggs/blob/main/.github/CONTRIBUTING.md)
 * [**🌍 翻译**](https://zh.crowdin.com/project/easter-eggs)
 
 ## ✍️ 协议
 
-* [**⚖️ 开源协议**](https://github.com/hushenghao/AndroidEasterEggs/blob/master/LICENSE)
+* [**⚖️ 开源协议**](https://github.com/hushenghao/AndroidEasterEggs/blob/main/LICENSE)
 * [**🖊️ 隐私协议**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Privacy-policy-zh-CN)
