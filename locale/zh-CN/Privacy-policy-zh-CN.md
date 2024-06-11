@@ -1,6 +1,6 @@
 # 隐私协议
 
-**更新日期：2023/09/10**
+**更新日期：2024/06/11**
 
 **生效日期：2022/08/20**
 
@@ -8,10 +8,13 @@
 
 ## 设备敏感权限
 
-### 存储权限（仅Android 10以下）
+### 存储权限（仅Android 10 以下）
 
-* 用于在分享Cat <img src='https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/44f909e6-6fa0-4750-9b83-ffa7d904a4af' width='30'/> 时，将Cat的图片存储到相册，它们通常被存储在 `/sdcard/Pictures/Cats/` 路径下；
+* 用于在分享 Cat <img src='https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/44f909e6-6fa0-4750-9b83-ffa7d904a4af' width='30'/> 时，将Cat的图片存储到相册，它们通常被存储在 `/sdcard/Pictures/Cats/` 路径下；
 
+### [POST_NOTIFICATIONS (Android 13 及以上)](https://developer.android.google.cn/develop/ui/views/notifications/notification-permission)
+
+* 发送一个通知在 Cat 到来时，Android 13, 12, 11 和 7 需要此权限；
 
 ## 第三方SDK
 
