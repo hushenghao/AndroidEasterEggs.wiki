@@ -9,11 +9,7 @@ Collections the Android release Easter Egg
 [![Crowdin](https://badges.crowdin.net/easter-eggs/localized.svg)](https://crowdin.com/project/easter-eggs)
 [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/hushenghao/AndroidEasterEggs/buildBeta.yml?logo=github&label=Beta%20CI)](https://github.com/hushenghao/AndroidEasterEggs/actions/workflows/buildBeta.yml)
 
-<div align="center">
-
-![logo](https://github.com/hushenghao/AndroidEasterEggs/blob/main/assets/image/ic_launcher_round.png?raw=true)
-
-</div>
+![featureGraphic](https://github.com/hushenghao/AndroidEasterEggs/blob/main/fastlane/metadata/android/en-US/images/featureGraphic.png?raw=true)
 
 This project contains the complete code of the system Easter eggs, which aims to organize and be
 compatible with all system easter eggs, so as to ensure that most devices can experience different
