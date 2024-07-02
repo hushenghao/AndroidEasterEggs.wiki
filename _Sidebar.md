@@ -10,9 +10,10 @@
 * [**☕ Sponsor**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Sponsor)
 * **Downloads**
   * [F-Droid](https://f-droid.org/packages/com.dede.android_eggs)
+  * [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.dede.android_eggs)
   * [GitHub](https://github.com/hushenghao/AndroidEasterEggs/releases)
-  * [Google Play](https://play.google.com/store/apps/details?id=com.dede.android_eggs&utm_source=Github&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1)
-  * [Pgyer (Beta version)](https://www.pgyer.com/eggs)
+  * [Play Store](https://play.google.com/store/apps/details?id=com.dede.android_eggs&utm_source=Github&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1)
+  * [Pgyer *(beta)*](https://www.pgyer.com/eggs)
 
 ## 🐞 Known issues
 
