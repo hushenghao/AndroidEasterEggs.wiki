@@ -1,4 +1,6 @@
-## 🌍 语言
+# 📖 Index
+
+## 🌍 Language
 
 | [中文](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home-zh-CN) | [English](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home) |
 |:---------------------------------------------------------------------:|:--------------------------------------------------------------------:|
