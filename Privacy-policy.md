@@ -28,4 +28,4 @@ Our Privacy Policy may change from time to time and we will post any privacy pol
 
 Contact: Hu Shenghao
 
-If you have any questions or complaints, please contact us via email: **dede.hu@qq.com**
+If you have any questions or complaints, please contact us via email: **<dede.hu@qq.com>**

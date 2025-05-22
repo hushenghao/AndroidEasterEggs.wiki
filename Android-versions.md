@@ -42,5 +42,5 @@
 6. <span id='id_egg_name'>There is no specific name for the old version of Easter eggs, and the
    system version alias is used here.</span>
 7. <span id='first_release_date'>The release date is the month in which the first official version
-   was released, and minor versions of MR Released after the official version are not listed. *
-   *Official versions of Android are released in September every year.**</span>
+   was released, and minor versions of MR Released after the official version are not listed.
+   **Official versions of Android are released in September every year.**</span>

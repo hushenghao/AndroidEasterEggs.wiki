@@ -3,9 +3,8 @@
 **Before v1.9.6**, Easter Eggs is configured `android:hasFragileUserData="true"` on manifest.
 
 [`android:hasFragileUserData`](https://developer.android.com/guide/topics/manifest/application-element#fragileuserdata)
-```
-Whether to show the user a prompt to keep the app's data when the user uninstalls the app. 
-```
+
+> Whether to show the user a prompt to keep the app's data when the user uninstalls the app.
 
 ![img_to_uninstall](https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/63507fd8-7aec-47c5-bfa2-01eecdd6f270)
 

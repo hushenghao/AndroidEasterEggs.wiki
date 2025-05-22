@@ -3,9 +3,8 @@
 **在 v1.9.6 之前**，Easter Eggs 在清单文件中配置了 `android:hasFragileUserData="true"`。
 
 [`android:hasFragileUserData`](https://developer.android.com/guide/topics/manifest/application-element#fragileuserdata)
-```
-是否在用户卸载应用时提示用户保留应用的数据。
-```
+
+> 是否在用户卸载应用时提示用户保留应用的数据。
 
 ![img_to_uninstall](https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/63507fd8-7aec-47c5-bfa2-01eecdd6f270)
 
