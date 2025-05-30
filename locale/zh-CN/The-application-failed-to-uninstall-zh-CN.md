@@ -14,10 +14,10 @@
 
 ## 怎样卸载 (推荐)
 
-这个方法可能对通过 GooglePlay 安装用户的无效, 因为它们使用的是不同的签名。
+这个方法可能对通过 Google Play 安装用户的无效, 因为它们使用的是不同的签名。
 
 1. 下载 [`Easter Eggs 最新版本`](https://github.com/hushenghao/AndroidEasterEggs/releases)；
-2. 安装 Apk，配置项 `android:hasFragileUserData="true"` 已经从最新版本中删除；
+2. 安装 APK，配置项 `android:hasFragileUserData="true"` 已经从最新版本中删除；
 3. 卸载 `Easter Eggs`。
 
 ## 使用 adb 卸载

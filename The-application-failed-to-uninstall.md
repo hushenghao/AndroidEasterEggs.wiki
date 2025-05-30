@@ -14,10 +14,10 @@ But it may cause the Package installer process of some devices to crash when uni
 
 ## How to Uninstall (Recommended)
 
-This method may not work for users who install through GooglePlay, as different apk signatures cannot override the installation.
+This method may not work for users who install through Google Play, as different apk signatures cannot override the installation.
 
 1. Download [`Easter Eggs latest version`](https://github.com/hushenghao/AndroidEasterEggs/releases);
-2. Install the Apk, the 'android:hasFragileUserData='true' configuration has been removed from the latest version;
+2. Install the APK, the 'android:hasFragileUserData='true' configuration has been removed from the latest version;
 3. Uninstall `Easter Eggs`.
 
 ## Use adb Uninstall
