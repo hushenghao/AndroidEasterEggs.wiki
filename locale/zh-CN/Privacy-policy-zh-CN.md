@@ -2,7 +2,7 @@
 
 **更新日期：2025/06/05**
 
-此隐私协议的目的，在于让您了解，当您使用 **Easter Eggs** 时，**我们可能会收集您的应用列表，但不会共享和上传您的任何隐私数据**。
+此隐私协议的目的，在于让您了解，当您使用 **Easter Eggs** 时，我们**不会访问和收集您的任何隐私数据**。
 
 ## 设备敏感权限
 
@@ -13,10 +13,6 @@
 ### [POST_NOTIFICATIONS (Android 13 及以上)](https://developer.android.google.cn/develop/ui/views/notifications/notification-permission)
 
 * 发送一个通知在 Cat 到来时，Android 13、12、11 和 7 需要此权限。
-
-### [QUERY_ALL_PACKAGES (Android 11 及以上)](https://developer.android.com/training/package-visibility)
-
-* 当 **Rocket Launcher** 图标集选择 `所有图标` 和 `所有应用图标` 时需要此权限。
 
 ## 第三方SDK
 

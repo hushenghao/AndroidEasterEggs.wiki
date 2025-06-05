@@ -2,7 +2,7 @@
 
 **Update Date: 2025/06/05**
 
-The purpose of this Privacy policy is to let you understand that when you use **Easter Eggs**, **we may collect your list of applications, but we will not share and upload any of your private data**.
+The purpose of this Privacy policy is to let you understand that when you use **Easter Eggs**, we **do not access or collect any of your private data**.
 
 ## Device sensitive permission
 
@@ -13,10 +13,6 @@ The purpose of this Privacy policy is to let you understand that when you use **
 ### [POST_NOTIFICATIONS (Android 13 and above)](https://developer.android.com/develop/ui/views/notifications/notification-permission)
 
 * Send a notification when the cat arrives. The Easter eggs for Android 13, 12, 11 and 7 require this permission.
-
-### [QUERY_ALL_PACKAGES (Android 11 and above)](https://developer.android.com/training/package-visibility)
-
-* **Rocket Launcher** icon collection selection, This permission is required when `All icons` and `All app icons` are selected.
 
 ## Third-party SDK
 
