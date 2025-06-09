@@ -9,6 +9,3 @@
 ![Alipay](https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/7c7ef5e2-621c-4c2b-9938-c8c6ec6a7ff6)
 
 ![Wxpay](https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/38fb7176-b876-44c0-9557-e88feb0a2c80)
-
-
-
