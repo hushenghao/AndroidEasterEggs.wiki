@@ -10,9 +10,7 @@ Collections the Android release Easter Egg
 
 ![featureGraphic](https://github.com/hushenghao/AndroidEasterEggs/blob/main/fastlane/metadata/android/en-US/images/featureGraphic.png?raw=true)
 
-This project contains the complete code of the system Easter eggs, which aims to organize and be
-compatible with all system easter eggs, so as to ensure that most devices can experience different
-versions of Easter eggs without making too many modifications to the easter egg's code.
+This project contains the complete code for all Android Easter eggs, aiming to organize and ensure compatibility with all Android Easter eggs. The goal is to enable most devices to experience different versions of the Easter eggs with minimal modifications to the Easter egg\'s code.
 
 ## Screenshots
 

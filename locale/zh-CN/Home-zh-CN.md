@@ -10,7 +10,7 @@
 
 ![featureGraphic](https://github.com/hushenghao/AndroidEasterEggs/blob/main/fastlane/metadata/android/en-US/images/featureGraphic.png?raw=true)
 
-项目包含了系统彩蛋完整代码，旨在对系统彩蛋的整理和兼容，以保证大多数设备可以体验到不同版本的彩蛋，不会对系统彩蛋代码做过多修改。部分版本使用了系统新特性，低版本只能使用部分功能。
+项目包含了系统彩蛋完整代码，旨在对系统彩蛋的整理和兼容，以保证大多数设备可以体验到不同版本的彩蛋，不会对系统彩蛋代码做过多修改。
 
 ## 截图
 
