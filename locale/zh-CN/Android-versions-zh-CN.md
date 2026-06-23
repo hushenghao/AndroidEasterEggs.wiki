@@ -2,6 +2,7 @@
 
 | 名称                                     | API level | 彩蛋                                         | 使用了新特性 [<sup>[1]</sup>](#id_new_features) | 最低 API [<sup>[2]</sup>](#id_full_egg_mini_api) | 发布时间 [<sup>[7]</sup>](#first_release_date) |
 |----------------------------------------|:---------:|--------------------------------------------|:-----------------------------------------:|:----------------------------------------------:|:------------------------------------------:|
+| Android 17 (Cinnamon Bun)              |    37     | Landroid                                   |                    🚫                     |                       -                        |                  2026-05                   |
 | Android 16 (Baklava)                   |    36     | Landroid                                   |                    🚫                     |                       -                        |                  2025-05                   |
 | Android 15 (Vanilla Ice Cream)         |    35     | Landroid                                   |                    🚫                     |                       -                        |                  2024-09                   |
 | Android 14 (Upside Down Cake)          |    34     | Landroid                                   |                    🚫                     |                       -                        |                  2023-09                   |
