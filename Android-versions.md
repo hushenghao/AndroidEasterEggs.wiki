@@ -2,8 +2,8 @@
 
 | Name                                   | API level | Egg                                        | Uses new features? [<sup>[1]</sup>](#id_new_features) | Minimum API [<sup>[2]</sup>](#id_full_egg_mini_api) | Release date [<sup>[7]</sup>](#first_release_date) |
 |----------------------------------------|:---------:|--------------------------------------------|:-----------------------------------------------------:|:---------------------------------------------------:|:--------------------------------------------------:|
-| Android 17 (Cinnamon Bun)              |    37     | Landroid                                   |                          🚫                           |                          -                          |                      2026-05                       |
-| Android 16 (Baklava)                   |    36     | Landroid                                   |                          🚫                           |                          -                          |                      2025-05                       |
+| Android 17-17.1 (Cinnamon Bun)         |  37-37.1  | Landroid                                   |                          🚫                           |                          -                          |                      2026-05                       |
+| Android 16-16.1 (Baklava)              |  36-36.1  | Landroid                                   |                          🚫                           |                          -                          |                      2025-05                       |
 | Android 15 (Vanilla Ice Cream)         |    35     | Landroid                                   |                          🚫                           |                          -                          |                      2024-09                       |
 | Android 14 (Upside Down Cake)          |    34     | Landroid                                   |                          🚫                           |                          -                          |                      2023-09                       |
 | Android 13 (Tiramisu)                  |    33     | Paint Chips                                |                           ✅                           |         31 [<sup>[3]</sup>](#id_android12)          |                      2022-09                       |
@@ -43,5 +43,5 @@
 6. <span id='id_egg_name'>There is no specific name for the old version of Easter eggs, and the
    system version alias is used here.</span>
 7. <span id='first_release_date'>The release date is the month in which the first official version
-   was released, and minor versions of MR Released after the official version are not listed.
-   **Official versions of Android are released in September every year.**</span>
+   was released, and minor versions released after the official version do not have a separate
+   date listed.</span>

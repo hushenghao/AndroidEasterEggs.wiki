@@ -2,8 +2,8 @@
 
 | 名称                                     | API level | 彩蛋                                         | 使用了新特性 [<sup>[1]</sup>](#id_new_features) | 最低 API [<sup>[2]</sup>](#id_full_egg_mini_api) | 发布时间 [<sup>[7]</sup>](#first_release_date) |
 |----------------------------------------|:---------:|--------------------------------------------|:-----------------------------------------:|:----------------------------------------------:|:------------------------------------------:|
-| Android 17 (Cinnamon Bun)              |    37     | Landroid                                   |                    🚫                     |                       -                        |                  2026-05                   |
-| Android 16 (Baklava)                   |    36     | Landroid                                   |                    🚫                     |                       -                        |                  2025-05                   |
+| Android 17-17.1 (Cinnamon Bun)         |  37-37.1  | Landroid                                   |                    🚫                     |                       -                        |                  2026-05                   |
+| Android 16-16.1 (Baklava)              |  36-36.1  | Landroid                                   |                    🚫                     |                       -                        |                  2025-05                   |
 | Android 15 (Vanilla Ice Cream)         |    35     | Landroid                                   |                    🚫                     |                       -                        |                  2024-09                   |
 | Android 14 (Upside Down Cake)          |    34     | Landroid                                   |                    🚫                     |                       -                        |                  2023-09                   |
 | Android 13 (Tiramisu)                  |    33     | Paint Chips                                |                     ✅                     |       31 [<sup>[3]</sup>](#id_android12)       |                  2022-09                   |
@@ -39,5 +39,4 @@
    中，扩展了 [快速设置](https://developer.android.google.cn/about/versions/nougat/android-7.0?hl=zh-cn#tile_api)
    的范围，使其更加有用而且更方便。</span>
 6. <span id='id_egg_name'>老版本的彩蛋没有具体命名，这里使用系统版本别名。</span>
-7. <span id='first_release_date'>发布时间为第一个正式版本发布的月份，正式版之后发布的MR小版本没有列出。
-   **目前Android正式版发布时间为每年的9月。**</span>
+7. <span id='first_release_date'>发布时间为第一个正式版本发布的月份，正式版之后发布的MR小版本不单独标注发布时间。</span>
