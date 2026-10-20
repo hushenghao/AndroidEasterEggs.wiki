@@ -1,4 +1,4 @@
-# Welcome to the Android Easter Eggs wiki
+# Welcome to the Android Easter Eggs
 
 ![featureGraphic](https://github.com/hushenghao/AndroidEasterEggs/blob/main/fastlane/metadata/android/en-US/images/featureGraphic.png?raw=true)
 
