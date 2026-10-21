@@ -9,6 +9,7 @@
 
 * [**👏 Welcome**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home)
 * [**🤖 Android Versions**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Android-versions)
+* [**📜 Project Timeline**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Project-timeline)
 * [**☕ Sponsor**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Sponsor)
 * **Downloads**
   * [F-Droid](https://f-droid.org/packages/com.dede.android_eggs)
