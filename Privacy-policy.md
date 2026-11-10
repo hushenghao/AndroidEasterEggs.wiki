@@ -16,9 +16,16 @@ The purpose of this Privacy policy is to let you understand that when you use **
 
 ## Third-party SDK
 
-### Google Play Core (In-App Review)
+### Google Play Core (In-App Review, In-App Update)
 
 * This SDK will be integrated only when this application is downloaded from the Play Store.
+
+The SDK is used for the following features. Google Play processes the data described for each of them:
+
+* **In-App Review** — Prompts the user to rate and review this application on the Play Store without leaving the app. Google Play processes the rating and the optional review text entered by the user, in order to publish the review on the Play Store. The data is encrypted. The review is displayed publicly on the Play Store or, if the app is in a closed test track, shared privately with the developer. Users can delete their reviews in their Google Play Store account or Google Account.
+* **In-App Update** — Checks whether a newer version of this application is available on Google Play, and installs the update through Google Play when one is available. Google Play processes device metadata, the application version and the list of installed modules and asset packs, in order to determine whether an update is available and what the expected update size is. The data is encrypted, it is not transferred to any third parties, and it is deleted after a fixed retention period.
+
+The Play Core Software Development Kit is provided under the following terms:
 
 1. By using the Play Core Software Development Kit, you agree to these terms in addition to the [Google APIs Terms of Service](https://developers.google.com/terms) ("API ToS"). If these terms are ever in conflict, these terms will take precedence over the API ToS. Please read these terms and the API ToS carefully.
 
