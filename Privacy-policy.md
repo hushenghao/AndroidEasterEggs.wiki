@@ -6,13 +6,15 @@ The purpose of this Privacy policy is to let you understand that when you use **
 
 ## Device sensitive permission
 
-### Storage permissions (Android 10 and below only)
+### Storage permissions (Android 9 and below only)
 
-* Used to save cat pictures <img src='https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/44f909e6-6fa0-4750-9b83-ffa7d904a4af' width='30'/> to the album when sharing Cat, they are usually stored in the `/sdcard/Pictures/Cats/` path. The Easter eggs for Android 13, 12, 11 and 7 require this permissions.
+* Used to save cat pictures <img src='https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/44f909e6-6fa0-4750-9b83-ffa7d904a4af' width='30'/> to the album, they are usually stored in the `/sdcard/Pictures/Cats/` path. It is requested when you save or share a cat from the Cat editor, or share a Neko cat in the Easter eggs for Android 13, 12, 11 and 7.
 
 ### [POST_NOTIFICATIONS (Android 13 and above)](https://developer.android.com/develop/ui/views/notifications/notification-permission)
 
-* Send a notification when the cat arrives. The Easter eggs for Android 13, 12, 11 and 7 require this permission.
+* Send a notification when a new cat arrives. It is shown as a conversation titled with the cat's name, and tapping it opens that cat. The Easter eggs for Android 13, 12, 11 and 7 require this permission.
+* Show the flight progress of the spacecraft in the Landroid Easter egg (destination, distance and ETA, landing status) as an ongoing, live-update notification; tapping it returns to the game. The Easter eggs for Android 17 and 16 use this notification.
+* Send a notification when the app crashes. It carries the crash details and offers actions to copy them or report them as a new issue.
 
 ## Third-party SDK
 

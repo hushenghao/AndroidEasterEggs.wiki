@@ -6,13 +6,15 @@
 
 ## 设备敏感权限
 
-### 存储权限（仅Android 10 以下）
+### 存储权限（仅 Android 9 及以下）
 
-* 用于在分享 Cat <img src='https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/44f909e6-6fa0-4750-9b83-ffa7d904a4af' width='30'/> 时，将Cat的图片存储到相册，它们通常被存储在 `/sdcard/Pictures/Cats/` 路径下。Android 13、12、11 和 7 需要此权限。
+* 用于将 Cat 的图片 <img src='https://github.com/hushenghao/AndroidEasterEggs/assets/28776451/44f909e6-6fa0-4750-9b83-ffa7d904a4af' width='30'/> 保存到相册，它们通常被存储在 `/sdcard/Pictures/Cats/` 路径下。当您在猫咪编辑器中保存或分享 Cat，或者分享 Android 13、12、11 和 7 彩蛋中的 Neko 猫时，会申请此权限。
 
 ### [POST_NOTIFICATIONS (Android 13 及以上)](https://developer.android.google.cn/develop/ui/views/notifications/notification-permission)
 
-* 发送一个通知在 Cat 到来时，Android 13、12、11 和 7 需要此权限。
+* 有新 Cat 到来时发送通知。通知以对话形式显示，标题为这只 Cat 的名字，点击通知即可打开它。Android 13、12、11 和 7 的彩蛋需要此权限。
+* 在 Landroid 彩蛋中显示飞船的飞行进度（目的地、距离与预计到达时间、着陆状态），表现为一条可实时更新的常驻通知，点击可回到游戏。Android 17 和 16 的彩蛋使用此通知。
+* 应用发生崩溃时发送一条通知。通知中带有崩溃详情，并提供复制详情、提交新 issue 的操作。
 
 ## 第三方SDK
 
