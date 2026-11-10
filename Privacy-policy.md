@@ -1,6 +1,6 @@
 # Privacy policy
 
-**Update Date: 2025/06/05**
+**Update Date: 2026/11/10**
 
 The purpose of this Privacy policy is to let you understand that when you use **Easter Eggs**, we **do not access or collect any of your private data**.
 
@@ -29,6 +29,14 @@ The purpose of this Privacy policy is to let you understand that when you use **
 4. Subject to these terms and the terms of the API ToS, you may copy and distribute Redistributable Code solely for inclusion as part of your API Client. Google and its licensors own all right, title and interest, including any and all intellectual property and other proprietary rights, in and to Redistributable Code. You will not modify, translate, or create derivative works of Redistributable Code.
 
 5. Google may make changes to these terms at any time with notice and the opportunity to decline further use of the Play Core Software Development Kit. Google will post notice of modifications to the terms at <https://developer.android.com/guide/playcore/license>. Changes will not be retroactive.
+
+## Content sources and copyright notice
+
+This application is an unofficial third-party app intended to showcase and discuss the Easter egg features of various Android versions. It is not affiliated with, authorized by, or otherwise associated with Google LLC.
+
+Some of the descriptive information, version details, and images, icons, or other resources in this application are obtained from publicly available sources on the Internet or from the Android Open Source Project (AOSP). All copyrights and other rights in such content remain with their respective owners. We cite such content only within a reasonable, non-commercial scope and provide attribution wherever the source can be identified. Such inclusion does not grant us any rights in the content, nor does it constitute any warranty as to its accuracy or completeness.
+
+If any rights holder believes that any content used in this application infringes their lawful rights, please contact us using the details below and provide the necessary proof of rights. We will promptly remove, replace, or adjust the relevant content after verification.
 
 ## Other
 
