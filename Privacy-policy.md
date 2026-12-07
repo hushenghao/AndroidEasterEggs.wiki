@@ -1,8 +1,8 @@
 # Privacy policy
 
-**Update Date: 2026/12/05**
+**Update Date: 2026/12/07**
 
-The purpose of this Privacy policy is to let you understand that when you use **Easter Eggs**, we **do not access or collect any of your private data**.
+The purpose of this Privacy Policy is to explain how **Easter Eggs** handles permissions and device information. We **do not collect, upload, or share any of your personal data with third parties**. Any optional access described below (such as the installed apps list or local crash diagnostics) is processed strictly on your device and only runs with your consent or explicit action; you can revoke your privacy policy consent at any time in Settings > About.
 
 ## Device sensitive permission
 
