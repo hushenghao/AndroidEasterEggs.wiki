@@ -1,6 +1,6 @@
 # Privacy policy
 
-**Update Date: 2026/11/10**
+**Update Date: 2026/12/05**
 
 The purpose of this Privacy policy is to let you understand that when you use **Easter Eggs**, we **do not access or collect any of your private data**.
 
@@ -14,9 +14,27 @@ The purpose of this Privacy policy is to let you understand that when you use **
 
 * Send a notification when a new cat arrives. It is shown as a conversation titled with the cat's name, and tapping it opens that cat. The Easter eggs for Android 13, 12, 11 and 7 require this permission.
 * Show the flight progress of the spacecraft in the Landroid Easter egg (destination, distance and ETA, landing status) as an ongoing, live-update notification; tapping it returns to the game. The Easter eggs for Android 17 and 16 use this notification.
-* Send a notification when the app crashes. It carries the crash details and offers actions to copy them or report them as a new issue.
+* Send a notification when the app crashes if notification permission has already been granted (the app does not request notification permission on the crash screen). It carries the crash details and offers actions to copy them or report them as a new issue.
+
+### [POST_PROMOTED_NOTIFICATIONS (Android 16 and above)](https://developer.android.com/develop/ui/views/notifications/live-update)
+
+* Used by the Android 17 and 16 Landroid Easter eggs to display the spacecraft's flight progress as a live-update ongoing notification.
+
+### Installed Apps List (Optional)
+
+* In the Rocket Launcher Easter egg, only the built-in Easter egg icons are displayed by default.
+* Only when you explicitly switch the icon source in Settings to "All app icons" or "All icons" does the app query the system launcher app list locally (via `QUERY_MAIN_LAUNCHER` / `<queries>`) to display installed app names and icons in the game. This list is processed strictly on your device and is never stored, uploaded, or shared with any third party.
+
+### Local Crash Reports
+
+* When an uncaught crash occurs, the app collects the crash stack trace along with basic device and app metadata (device model, brand, device code, Android SDK version, app version, and build revision) locally so you can inspect or troubleshoot the issue.
+* No screenshots are captured, and no crash data is uploaded automatically. The information leaves your device only if you actively tap Copy (writing it to the system clipboard) or Report Issue (opening a pre-filled GitHub issue page for your manual review and submission).
 
 ## Third-party SDK
+
+### GitHub Release API (FOSS / Non-Play Store Builds)
+
+* In the open-source (FOSS) variant, when you manually tap the check-for-updates button in Settings, the app sends a standard HTTPS request to the GitHub API (`https://api.github.com/repos/hushenghao/AndroidEasterEggs/releases/latest`) to fetch the latest version number, changelog, and APK download link. This request does not carry any personal or device identifier data.
 
 ### Google Play Core (In-App Review, In-App Update)
 
