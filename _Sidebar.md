@@ -10,7 +10,6 @@
 * [**👏 Welcome**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home)
 * [**🤖 Android Versions**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Android-versions)
 * [**📜 Project Timeline**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Project-timeline)
-* [**🐱 Neko Cats**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Neko-Cats)
 * [**☕ Sponsor**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Sponsor)
 * **Downloads**
   * [F-Droid](https://f-droid.org/packages/com.dede.android_eggs)
@@ -19,8 +18,9 @@
   * [Play Store](https://play.google.com/store/apps/details?id=com.dede.android_eggs&utm_source=Github&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1)
   * [Pgyer *(beta)*](https://www.pgyer.com/eggs)
 
-## 🐞 Known issues
+## ❓ FAQ
 
+* [**🐱 Neko Cats**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Neko-Cats)
 * [**The application failed to uninstall**](https://github.com/hushenghao/AndroidEasterEggs/wiki/The-application-failed-to-uninstall)
 
 ## 👷 Developers
