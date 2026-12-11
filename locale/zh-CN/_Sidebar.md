@@ -10,6 +10,7 @@
 * [**👏 欢迎**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Home-zh-CN)
 * [**🤖 Android 版本**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Android-versions-zh-CN)
 * [**📜 项目时间线**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Project-timeline-zh-CN)
+* [**🐱 猫彩蛋**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Neko-Cats-zh-CN)
 * [**☕ 捐赠**](https://github.com/hushenghao/AndroidEasterEggs/wiki/Sponsor-zh-CN)
 * **下载**
   * [F-Droid](https://f-droid.org/packages/com.dede.android_eggs)
