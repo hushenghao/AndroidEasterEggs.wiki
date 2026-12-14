@@ -67,3 +67,14 @@ final float new_cat_prob = (food < probs.length) ? probs[food] : waterLevel100;
 - **Android 7：** 喂 Chicken（65%）或 Treat（90%），别只喂最便宜的 Bits。
 
 以上均为 AOSP 原始规则，本应用有意不做修改。
+
+## 水碗：点击随机水位
+
+Android 11 / 12 / 13 的水碗用 `ToggleRangeTemplate` 替代了 AOSP 的
+`RangeTemplate`，所以设备控制卡片同时支持两种手势：
+
+- **拖动**卡片左右，精确选择水位（原有行为）。
+- **点击**卡片，随机跳到某个水位（10–200 mL，10 的倍数）。
+
+在面板不转发拖动的情况下，点击尤其有用：部分 OEM 面板（例如 MIUI/HyperOS）
+会渲染第三方卡片但忽略横向拖动，导致水位一直停在默认的 0、新猫概率恒为 0%。

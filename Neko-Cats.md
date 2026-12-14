@@ -90,3 +90,16 @@ branch is forced when there are no cats yet.)
 
 These are AOSP rules; the app intentionally keeps the original behavior
 unmodified.
+
+## Water bowl: tap to randomize
+
+The Android 11 / 12 / 13 water bowl uses `ToggleRangeTemplate` instead of the
+AOSP `RangeTemplate`, so the Device Controls card supports both gestures:
+
+- **Drag** the card left/right to pick an exact level (the original behavior).
+- **Tap** the card to jump to a random level (a multiple of 10 mL, 10–200).
+
+Tapping is useful where the panel does not forward the drag gesture — some OEM
+panels (e.g. MIUI/HyperOS) render the third-party card but ignore horizontal
+drags, which would otherwise leave the level stuck at its default of 0 and the
+new-cat probability at 0 %.
